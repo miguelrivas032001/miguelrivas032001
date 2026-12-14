@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Miguel Rivas, desarrollador Full Stack">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1a1b3a"/></linearGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+  <clipPath id="card"><rect width="1200" height="420" rx="22"/></clipPath>
+</defs>
+<style>
+  .sans{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+  .mono{font-family:Consolas,'Fira Code',Menlo,monospace;font-size:17px}
+  .l{opacity:0;animation:in .5s ease forwards}
+  .l1{animation-delay:.4s}.l2{animation-delay:1.0s}.l3{animation-delay:1.6s}.l4{animation-delay:2.2s}.l5{animation-delay:2.8s}.l6{animation-delay:3.4s}.l7{animation-delay:4.0s}
+  .cur{animation:blink 1s steps(1) infinite}
+  .o1{animation:float 9s ease-in-out infinite}.o2{animation:float 11s ease-in-out -4s infinite}
+  .dot{animation:pulse 1.6s ease-in-out infinite}
+  @keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:translateX(0)}}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes float{50%{transform:translate(18px,-22px)}}
+  @keyframes pulse{50%{opacity:.25}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+  <circle class="o1" cx="90" cy="380" r="150" fill="#38bdf8" opacity=".12"/>
+  <circle class="o2" cx="1140" cy="40" r="170" fill="#f472b6" opacity=".12"/>
+
+  <g class="sans">
+    <text x="64" y="128" font-size="24" fill="#94a3b8">👋 Hola, soy</text>
+    <text x="60" y="206" font-size="74" font-weight="800" fill="url(#name)">Miguel Rivas</text>
+    <text x="64" y="256" font-size="30" font-weight="600" fill="#e2e8f0">Desarrollador Full Stack</text>
+    <text x="64" y="294" font-size="19" fill="#94a3b8">Java · Spring Boot · Angular · PostgreSQL · Docker</text>
+    <circle class="dot" cx="71" cy="337" r="6" fill="#4ade80"/>
+    <text x="88" y="343" font-size="17" fill="#cbd5e1">Desde Ecuador, construyendo cosas que se usan</text>
+  </g>
+
+  <g transform="translate(660,62)">
+    <rect width="478" height="296" rx="14" fill="#0d1117" stroke="#30363d"/>
+    <path d="M0 14A14 14 0 0 1 14 0H464A14 14 0 0 1 478 14V40H0Z" fill="#161b22"/>
+    <circle cx="22" cy="20" r="6" fill="#ff5f56"/><circle cx="42" cy="20" r="6" fill="#ffbd2e"/><circle cx="62" cy="20" r="6" fill="#27c93f"/>
+    <text x="239" y="25" text-anchor="middle" class="mono" fill="#8b949e" style="font-size:13px">Miguel.java</text>
+    <g class="mono" fill="#e6edf3" xml:space="preserve">
+      <text class="l l1" x="24" y="76"><tspan fill="#ff7b72">public class</tspan> <tspan fill="#ffa657">Miguel</tspan> {</text>
+      <text class="l l2" x="44" y="108"><tspan fill="#ff7b72">String</tspan> rol = <tspan fill="#a5d6ff">"Full Stack"</tspan>;</text>
+      <text class="l l3" x="44" y="140"><tspan fill="#ff7b72">String</tspan>[] back = {<tspan fill="#a5d6ff">"Java"</tspan>, <tspan fill="#a5d6ff">"Spring"</tspan>};</text>
+      <text class="l l4" x="44" y="172"><tspan fill="#ff7b72">String</tspan>[] front = {<tspan fill="#a5d6ff">"Angular"</tspan>, <tspan fill="#a5d6ff">"TS"</tspan>};</text>
+      <text class="l l5" x="44" y="204"><tspan fill="#ff7b72">String</tspan> proyecto = <tspan fill="#a5d6ff">"Futlive ⚽"</tspan>;</text>
+      <text class="l l6" x="44" y="236"><tspan fill="#8b949e">// código abierto para todos</tspan></text>
+      <text class="l l7" x="24" y="268">}<tspan class="cur" fill="#38bdf8"> ▌</tspan></text>
+    </g>
+  </g>
+</g>
+</svg>
